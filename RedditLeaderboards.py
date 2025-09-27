@@ -2,6 +2,8 @@ import os
 import praw
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # Load the environment variables from Credentials.env
 env_path = os.path.join(os.path.dirname(__file__), "Credentials.env")
 load_dotenv(env_path)  # ✅ Corrected: Now loading environment variables correctly
